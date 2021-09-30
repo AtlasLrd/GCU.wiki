@@ -1,0 +1,1 @@
+<p>Hoy en día, los jóvenes no saben muy bien qué carrera elegir y no tienen una buena información ni orientación sobre ellas, y eligen una carrera que piensan que les gustara y resulta que no es para ellos.<p/>
